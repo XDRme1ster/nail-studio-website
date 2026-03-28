@@ -1,0 +1,7 @@
+django>=5.1
+pillow
+python-decouple
+whitenoise
+dj-database-url
+psycopg2-binary
+gunicorn

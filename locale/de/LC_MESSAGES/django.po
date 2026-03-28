@@ -1,0 +1,236 @@
+#
+msgid ""
+msgstr ""
+"Language: de\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Leistungen"
+msgstr "Leistungen"
+
+msgid "Über mich"
+msgstr "Über mich"
+
+msgid "Kontakt"
+msgstr "Kontakt"
+
+msgid "Jetzt buchen"
+msgstr "Jetzt buchen"
+
+msgid "Sprache"
+msgstr "Sprache"
+
+msgid "Schönheit beginnt mit gepflegten Nägeln."
+msgstr "Schönheit beginnt mit gepflegten Nägeln."
+
+msgid "Öffnungszeiten"
+msgstr "Öffnungszeiten"
+
+msgid "Mo – Fr: 09:00 – 18:00 Uhr"
+msgstr "Mo – Fr: 09:00 – 18:00 Uhr"
+
+msgid "Sa: 09:00 – 14:00 Uhr"
+msgstr "Sa: 09:00 – 14:00 Uhr"
+
+msgid "So: geschlossen"
+msgstr "So: geschlossen"
+
+msgid "Nachricht senden"
+msgstr "Nachricht senden"
+
+msgid "Alle Rechte vorbehalten."
+msgstr "Alle Rechte vorbehalten."
+
+msgid "Startseite"
+msgstr "Startseite"
+
+msgid "Willkommen im"
+msgstr "Willkommen im"
+
+msgid "Deine Nägel.<br>Dein <span>Stil.</span>"
+msgstr "Deine Nägel.<br>Dein <span>Stil.</span>"
+
+msgid ""
+"Professionelle Nagelpflege, Gel-Nägel und kreatives Nail Art – individuell "
+"und mit Leidenschaft."
+msgstr ""
+"Professionelle Nagelpflege, Gel-Nägel und kreatives Nail Art – individuell "
+"und mit Leidenschaft."
+
+msgid "Termin buchen"
+msgstr "Termin buchen"
+
+msgid "Leistungen ansehen"
+msgstr "Leistungen ansehen"
+
+msgid "Was wir anbieten"
+msgstr "Was wir anbieten"
+
+msgid "Unsere Leistungen"
+msgstr "Unsere Leistungen"
+
+msgid ""
+"Von der klassischen Maniküre bis zum aufwendigen Nail Art – für jeden "
+"Geschmack das Richtige."
+msgstr ""
+"Von der klassischen Maniküre bis zum aufwendigen Nail Art – für jeden "
+"Geschmack das Richtige."
+
+msgid "Keine Leistungen gefunden."
+msgstr "Keine Leistungen gefunden."
+
+msgid "Buchen"
+msgstr "Buchen"
+
+msgid "Mit Herz und Leidenschaft"
+msgstr "Mit Herz und Leidenschaft"
+
+msgid ""
+"Ich bin Inhaberin dieses Nail Studios und seit über 5 Jahren "
+"leidenschaftliche Nageltechnikerin. Für mich ist jeder Nagel ein kleines "
+"Kunstwerk."
+msgstr ""
+"Ich bin Inhaberin dieses Nail Studios und seit über 5 Jahren "
+"leidenschaftliche Nageltechnikerin. Für mich ist jeder Nagel ein kleines "
+"Kunstwerk."
+
+msgid ""
+"Bei mir bist du in besten Händen – ich verwende ausschließlich hochwertige "
+"Produkte und lege größten Wert auf Hygiene und dein Wohlbefinden."
+msgstr ""
+"Bei mir bist du in besten Händen – ich verwende ausschließlich hochwertige "
+"Produkte und lege größten Wert auf Hygiene und dein Wohlbefinden."
+
+msgid "Termin vereinbaren"
+msgstr "Termin vereinbaren"
+
+msgid "Bereit für perfekte Nägel?"
+msgstr "Bereit für perfekte Nägel?"
+
+msgid "Buche jetzt deinen Wunschtermin – schnell, einfach und kostenlos."
+msgstr "Buche jetzt deinen Wunschtermin – schnell, einfach und kostenlos."
+
+msgid "Leistung wählen"
+msgstr "Leistung wählen"
+
+msgid "Leistung"
+msgstr "Leistung"
+
+msgid "Termin"
+msgstr "Termin"
+
+msgid "Bestätigung"
+msgstr "Bestätigung"
+
+msgid "Welche Leistung wünschst du?"
+msgstr "Welche Leistung wünschst du?"
+
+msgid "Datum & Uhrzeit wählen"
+msgstr "Datum & Uhrzeit wählen"
+
+msgid "Datum wählen"
+msgstr "Datum wählen"
+
+msgid "Zeigen"
+msgstr "Zeigen"
+
+msgid "Verfügbare Zeiten am"
+msgstr "Verfügbare Zeiten am"
+
+msgid "An diesem Tag sind keine freien Termine verfügbar."
+msgstr "An diesem Tag sind keine freien Termine verfügbar."
+
+msgid "Bitte wähle ein anderes Datum."
+msgstr "Bitte wähle ein anderes Datum."
+
+msgid "Zurück"
+msgstr "Zurück"
+
+msgid "Weiter"
+msgstr "Weiter"
+
+msgid "Weiter…"
+msgstr "Weiter…"
+
+msgid "Buchung bestätigen"
+msgstr "Buchung bestätigen"
+
+msgid "Zusammenfassung"
+msgstr "Zusammenfassung"
+
+msgid "Preis"
+msgstr "Preis"
+
+msgid "Datum"
+msgstr "Datum"
+
+msgid "Uhrzeit"
+msgstr "Uhrzeit"
+
+msgid "Uhr"
+msgstr "Uhr"
+
+msgid "Deine Daten"
+msgstr "Deine Daten"
+
+msgid "Buchung wird gespeichert…"
+msgstr "Buchung wird gespeichert…"
+
+msgid "Jetzt verbindlich buchen"
+msgstr "Jetzt verbindlich buchen"
+
+msgid "Buchung bestätigt!"
+msgstr "Buchung bestätigt!"
+
+msgid "Hallo"
+msgstr "Hallo"
+
+msgid "dein Termin wurde erfolgreich gebucht. Eine Bestätigung wurde an"
+msgstr "dein Termin wurde erfolgreich gebucht. Eine Bestätigung wurde an"
+
+msgid "gesendet."
+msgstr "gesendet."
+
+msgid "Zurück zur Startseite"
+msgstr "Zurück zur Startseite"
+
+msgid "Schreib uns"
+msgstr "Schreib uns"
+
+msgid "Du hast Fragen oder Sonderwünsche? Schreib mir einfach eine Nachricht!"
+msgstr ""
+"Du hast Fragen oder Sonderwünsche? Schreib mir einfach eine Nachricht!"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "E-Mail"
+msgstr "E-Mail"
+
+msgid "Telefon"
+msgstr "Telefon"
+
+msgid "Anmerkungen"
+msgstr "Anmerkungen"
+
+msgid "Vor- und Nachname"
+msgstr "Vor- und Nachname"
+
+msgid "Optionale Hinweise..."
+msgstr "Optionale Hinweise..."
+
+msgid "Nachricht"
+msgstr "Nachricht"
+
+msgid ""
+"Dieser Termin wurde leider zwischenzeitlich vergeben. Bitte wähle einen "
+"anderen."
+msgstr ""
+"Dieser Termin wurde leider zwischenzeitlich vergeben. Bitte wähle einen "
+"anderen."
+
+msgid "Deine Nachricht wurde gesendet. Wir melden uns bald!"
+msgstr "Deine Nachricht wurde gesendet. Wir melden uns bald!"
+
+msgid "Buchungsbestätigung – Nail Studio"
+msgstr "Buchungsbestätigung – Nail Studio"

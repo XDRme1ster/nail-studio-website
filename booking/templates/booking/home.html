@@ -1,0 +1,115 @@
+{% extends "booking/base.html" %}
+{% load i18n %}
+
+{% block title %}Nail Studio – {% trans "Startseite" %}{% endblock %}
+
+{% block content %}
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-6">
+        <p class="text-uppercase fw-600 mb-2" style="color:var(--rose); letter-spacing:0.12em; font-size:0.9rem;">
+          ✦ {% trans "Willkommen im" %}
+        </p>
+        <h1 class="hero-title mb-3">
+          {% trans "Deine Nägel.<br>Dein <span>Stil.</span>" %}
+        </h1>
+        <p class="hero-subtitle mb-4">
+          {% trans "Professionelle Nagelpflege, Gel-Nägel und kreatives Nail Art – individuell und mit Leidenschaft." %}
+        </p>
+        <div class="d-grid d-sm-flex gap-3">
+          <a href="{% url 'book_service' %}" class="btn btn-rose btn-lg">
+            <i class="bi bi-calendar-check me-2"></i>{% trans "Termin buchen" %}
+          </a>
+          <a href="#leistungen" class="btn btn-outline-rose btn-lg">{% trans "Leistungen ansehen" %}</a>
+        </div>
+      </div>
+      <div class="col-lg-6 text-center d-none d-lg-block">
+        <div style="font-size: 10rem; line-height:1; filter: drop-shadow(0 8px 24px rgba(212,104,138,0.25));">
+          💅
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="py-6 py-md-7" id="leistungen" style="padding-top:5rem; padding-bottom:5rem;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="text-uppercase fw-600 mb-1" style="color:var(--rose); letter-spacing:0.12em; font-size:0.85rem;">{% trans "Was wir anbieten" %}</p>
+      <h2 class="section-title">{% trans "Unsere Leistungen" %}</h2>
+      <div class="section-divider"></div>
+      <p class="text-muted mx-auto" style="max-width:500px;">{% trans "Von der klassischen Maniküre bis zum aufwendigen Nail Art – für jeden Geschmack das Richtige." %}</p>
+    </div>
+    <div class="row g-4">
+      {% for service in services %}
+      <div class="col-sm-6 col-lg-4">
+        <div class="card service-card">
+          {% if service.photo %}
+            <img src="{{ service.photo.url }}" class="card-img-top" alt="{{ service.name_de }}">
+          {% else %}
+            <div class="card-img-placeholder">💅</div>
+          {% endif %}
+          <div class="card-body d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5 class="card-title mb-0">
+                {% if LANGUAGE_CODE == 'en' %}{{ service.name_en }}{% else %}{{ service.name_de }}{% endif %}
+              </h5>
+              <span class="price-badge">€{{ service.price }}</span>
+            </div>
+            <p class="card-text text-muted flex-grow-1" style="font-size:0.9rem;">
+              {% if LANGUAGE_CODE == 'en' %}{{ service.description_en }}{% else %}{{ service.description_de }}{% endif %}
+            </p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="duration-text"><i class="bi bi-clock me-1"></i>{{ service.duration_minutes }} Min.</span>
+              <a href="{% url 'book_calendar' service.id %}" class="btn btn-rose btn-sm">{% trans "Buchen" %}</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      {% empty %}
+      <div class="col-12 text-center text-muted">{% trans "Keine Leistungen gefunden." %}</div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="about-section py-5" id="ueber-mich">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-lg-6 text-center">
+        <div style="font-size: 7rem; filter: drop-shadow(0 4px 12px rgba(212,104,138,0.2));">🌸</div>
+      </div>
+      <div class="col-lg-6">
+        <p class="text-uppercase fw-600 mb-1" style="color:var(--rose); letter-spacing:0.12em; font-size:0.85rem;">{% trans "Über mich" %}</p>
+        <h2 class="section-title mb-3">{% trans "Mit Herz und Leidenschaft" %}</h2>
+        <p class="text-muted mb-3">
+          {% trans "Ich bin Inhaberin dieses Nail Studios und seit über 5 Jahren leidenschaftliche Nageltechnikerin. Für mich ist jeder Nagel ein kleines Kunstwerk." %}
+        </p>
+        <p class="text-muted mb-4">
+          {% trans "Bei mir bist du in besten Händen – ich verwende ausschließlich hochwertige Produkte und lege größten Wert auf Hygiene und dein Wohlbefinden." %}
+        </p>
+        <a href="{% url 'book_service' %}" class="btn btn-rose">
+          <i class="bi bi-calendar-heart me-2"></i>{% trans "Termin vereinbaren" %}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Banner -->
+<section class="py-5" style="background: var(--rose); color: white;">
+  <div class="container text-center">
+    <h2 class="brand-font text-white mb-3" style="font-size:2rem;">{% trans "Bereit für perfekte Nägel?" %}</h2>
+    <p class="mb-4 opacity-75">{% trans "Buche jetzt deinen Wunschtermin – schnell, einfach und kostenlos." %}</p>
+    <a href="{% url 'book_service' %}" class="btn btn-lg" style="background:white; color:var(--rose); border-radius:50px; font-weight:700; padding: 0.75rem 2.5rem;">
+      <i class="bi bi-calendar-plus me-2"></i>{% trans "Jetzt buchen" %}
+    </a>
+  </div>
+</section>
+
+{% endblock %}

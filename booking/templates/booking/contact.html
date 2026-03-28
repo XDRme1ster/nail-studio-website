@@ -1,0 +1,45 @@
+{% extends "booking/base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Kontakt" %} – Nail Studio{% endblock %}
+
+{% block content %}
+<div class="container py-5" style="max-width:650px;">
+
+  <div class="text-center mb-5">
+    <p class="text-uppercase fw-600 mb-1" style="color:var(--rose); letter-spacing:0.12em; font-size:0.85rem;">{% trans "Schreib uns" %}</p>
+    <h1 class="section-title">{% trans "Kontakt" %}</h1>
+    <div class="section-divider"></div>
+    <p class="text-muted">{% trans "Du hast Fragen oder Sonderwünsche? Schreib mir einfach eine Nachricht!" %}</p>
+  </div>
+
+  <div class="card border-0 shadow-sm rounded-4 p-4 p-md-5">
+    <form method="post">
+      {% csrf_token %}
+      {% for field in form %}
+      <div class="mb-4">
+        <label class="form-label" for="{{ field.id_for_label }}">{{ field.label }}</label>
+        {{ field }}
+        {% if field.errors %}
+          <div class="text-danger small mt-1">
+            {% for error in field.errors %}{{ error }}{% endfor %}
+          </div>
+        {% endif %}
+      </div>
+      {% endfor %}
+
+      <button type="submit" class="btn btn-rose w-100 btn-lg">
+        <i class="bi bi-send me-2"></i>{% trans "Nachricht senden" %}
+      </button>
+    </form>
+  </div>
+
+  <div class="row g-4 mt-4 text-center">
+    <div class="col-12">
+      <i class="bi bi-instagram" style="font-size:1.5rem; color:var(--rose);"></i>
+      <p class="mt-1 mb-0 text-muted small">@nailstudio</p>
+    </div>
+  </div>
+
+</div>
+{% endblock %}

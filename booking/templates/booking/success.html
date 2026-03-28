@@ -1,0 +1,43 @@
+{% extends "booking/base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Buchung bestätigt" %} – Nail Studio{% endblock %}
+
+{% block content %}
+<div class="container py-5 text-center">
+  <div class="success-card card p-5 mt-3">
+    <div class="success-icon mb-3">✅</div>
+    <h1 class="section-title mb-2">{% trans "Buchung bestätigt!" %}</h1>
+    <p class="text-muted mb-4">
+      {% trans "Hallo" %} <strong>{{ appointment.customer_name }}</strong> –
+      {% trans "dein Termin wurde erfolgreich gebucht. Eine Bestätigung wurde an" %}
+      <strong>{{ appointment.customer_email }}</strong> {% trans "gesendet." %}
+    </p>
+
+    <div class="booking-summary text-start mb-4">
+      <div class="row g-3">
+        <div class="col-6">
+          <span class="text-muted small">{% trans "Leistung" %}</span>
+          <p class="mb-0 fw-600">{{ appointment.service.name_de }}</p>
+        </div>
+        <div class="col-6">
+          <span class="text-muted small">{% trans "Datum" %}</span>
+          <p class="mb-0 fw-600">{{ appointment.date|date:"d.m.Y" }}</p>
+        </div>
+        <div class="col-6">
+          <span class="text-muted small">{% trans "Uhrzeit" %}</span>
+          <p class="mb-0 fw-600">{{ appointment.start_time|time:"H:i" }} – {{ appointment.end_time|time:"H:i" }} Uhr</p>
+        </div>
+        <div class="col-6">
+          <span class="text-muted small">{% trans "Preis" %}</span>
+          <p class="mb-0 fw-600">€{{ appointment.service.price }}</p>
+        </div>
+      </div>
+    </div>
+
+    <a href="{% url 'home' %}" class="btn btn-rose btn-lg">
+      <i class="bi bi-house me-2"></i>{% trans "Zurück zur Startseite" %}
+    </a>
+  </div>
+</div>
+{% endblock %}

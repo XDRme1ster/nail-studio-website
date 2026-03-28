@@ -1,0 +1,233 @@
+#
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Leistungen"
+msgstr "Services"
+
+msgid "Über mich"
+msgstr "About me"
+
+msgid "Kontakt"
+msgstr "Contact"
+
+msgid "Jetzt buchen"
+msgstr "Book now"
+
+msgid "Sprache"
+msgstr "Language"
+
+msgid "Schönheit beginnt mit gepflegten Nägeln."
+msgstr "Beauty starts with well-groomed nails."
+
+msgid "Öffnungszeiten"
+msgstr "Opening hours"
+
+msgid "Mo – Fr: 09:00 – 18:00 Uhr"
+msgstr "Mon – Fri: 09:00 – 18:00"
+
+msgid "Sa: 09:00 – 14:00 Uhr"
+msgstr "Sat: 09:00 – 14:00"
+
+msgid "So: geschlossen"
+msgstr "Sun: closed"
+
+msgid "Nachricht senden"
+msgstr "Send message"
+
+msgid "Alle Rechte vorbehalten."
+msgstr "All rights reserved."
+
+msgid "Startseite"
+msgstr "Home"
+
+msgid "Willkommen im"
+msgstr "Welcome to the"
+
+msgid "Deine Nägel.<br>Dein <span>Stil.</span>"
+msgstr "Your nails.<br>Your <span>style.</span>"
+
+msgid ""
+"Professionelle Nagelpflege, Gel-Nägel und kreatives Nail Art – individuell "
+"und mit Leidenschaft."
+msgstr ""
+"Professional nail care, gel nails and creative nail art – individual and "
+"with passion."
+
+msgid "Termin buchen"
+msgstr "Book appointment"
+
+msgid "Leistungen ansehen"
+msgstr "View services"
+
+msgid "Was wir anbieten"
+msgstr "What we offer"
+
+msgid "Unsere Leistungen"
+msgstr "Our services"
+
+msgid ""
+"Von der klassischen Maniküre bis zum aufwendigen Nail Art – für jeden "
+"Geschmack das Richtige."
+msgstr ""
+"From classic manicure to elaborate nail art – something for every taste."
+
+msgid "Keine Leistungen gefunden."
+msgstr "No services found."
+
+msgid "Buchen"
+msgstr "Book"
+
+msgid "Mit Herz und Leidenschaft"
+msgstr "With heart and passion"
+
+msgid ""
+"Ich bin Inhaberin dieses Nail Studios und seit über 5 Jahren "
+"leidenschaftliche Nageltechnikerin. Für mich ist jeder Nagel ein kleines "
+"Kunstwerk."
+msgstr ""
+"I am the owner of this nail studio and have been a passionate nail "
+"technician for over 5 years. For me, every nail is a small work of art."
+
+msgid ""
+"Bei mir bist du in besten Händen – ich verwende ausschließlich hochwertige "
+"Produkte und lege größten Wert auf Hygiene und dein Wohlbefinden."
+msgstr ""
+"You are in the best hands with me – I only use high-quality products and "
+"place the greatest value on hygiene and your well-being."
+
+msgid "Termin vereinbaren"
+msgstr "Make an appointment"
+
+msgid "Bereit für perfekte Nägel?"
+msgstr "Ready for perfect nails?"
+
+msgid "Buche jetzt deinen Wunschtermin – schnell, einfach und kostenlos."
+msgstr "Book your desired appointment now – quick, easy and free."
+
+msgid "Leistung wählen"
+msgstr "Choose service"
+
+msgid "Leistung"
+msgstr "Service"
+
+msgid "Termin"
+msgstr "Appointment"
+
+msgid "Bestätigung"
+msgstr "Confirmation"
+
+msgid "Welche Leistung wünschst du?"
+msgstr "Which service would you like?"
+
+msgid "Datum & Uhrzeit wählen"
+msgstr "Choose date & time"
+
+msgid "Datum wählen"
+msgstr "Choose date"
+
+msgid "Zeigen"
+msgstr "Show"
+
+msgid "Verfügbare Zeiten am"
+msgstr "Available times on"
+
+msgid "An diesem Tag sind keine freien Termine verfügbar."
+msgstr "No available appointments on this day."
+
+msgid "Bitte wähle ein anderes Datum."
+msgstr "Please choose a different date."
+
+msgid "Zurück"
+msgstr "Back"
+
+msgid "Weiter"
+msgstr "Continue"
+
+msgid "Weiter…"
+msgstr "Continue…"
+
+msgid "Buchung bestätigen"
+msgstr "Confirm booking"
+
+msgid "Zusammenfassung"
+msgstr "Summary"
+
+msgid "Preis"
+msgstr "Price"
+
+msgid "Datum"
+msgstr "Date"
+
+msgid "Uhrzeit"
+msgstr "Time"
+
+msgid "Uhr"
+msgstr ""
+
+msgid "Deine Daten"
+msgstr "Your details"
+
+msgid "Buchung wird gespeichert…"
+msgstr "Saving booking…"
+
+msgid "Jetzt verbindlich buchen"
+msgstr "Book now"
+
+msgid "Buchung bestätigt!"
+msgstr "Booking confirmed!"
+
+msgid "Hallo"
+msgstr "Hello"
+
+msgid "dein Termin wurde erfolgreich gebucht. Eine Bestätigung wurde an"
+msgstr ""
+"your appointment has been successfully booked. A confirmation was sent to"
+
+msgid "gesendet."
+msgstr "sent."
+
+msgid "Zurück zur Startseite"
+msgstr "Back to home"
+
+msgid "Schreib uns"
+msgstr "Write to us"
+
+msgid "Du hast Fragen oder Sonderwünsche? Schreib mir einfach eine Nachricht!"
+msgstr "Do you have questions or special requests? Just send me a message!"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "E-Mail"
+msgstr "Email"
+
+msgid "Telefon"
+msgstr "Phone"
+
+msgid "Anmerkungen"
+msgstr "Notes"
+
+msgid "Vor- und Nachname"
+msgstr "First and last name"
+
+msgid "Optionale Hinweise..."
+msgstr "Optional notes..."
+
+msgid "Nachricht"
+msgstr "Message"
+
+msgid ""
+"Dieser Termin wurde leider zwischenzeitlich vergeben. Bitte wähle einen "
+"anderen."
+msgstr ""
+"This appointment has unfortunately just been taken. Please choose another."
+
+msgid "Deine Nachricht wurde gesendet. Wir melden uns bald!"
+msgstr "Your message has been sent. We will get back to you soon!"
+
+msgid "Buchungsbestätigung – Nail Studio"
+msgstr "Booking confirmation – Nail Studio"
